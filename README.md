@@ -24,7 +24,7 @@ Furthermore, customer sentiment is driven primarily by engagement depth rather t
 
 • Key Finding: Customer satisfaction scales sharply with engagement—rising from 1.5 in the lowest active tier (21–40) to 4.6 in the highest tier (81–100)—yet 89.3% of the customer base (358 of 401 customers) sits in the mid-range engagement tiers (41–80) where satisfaction averages only 2.6 to 3.3. Meanwhile, satisfaction remains nearly identical across platforms (3.0 on Website vs. 2.9 on App), indicating that engagement depth—not channel choice—is the primary driver of customer sentiment.
 
-[View dashboard 2]{images/engagement_satisfaction.png)
+[View dashboard 2](images/engagement_satisfaction.png)
 <br>
 
 ### 3. Platform Behavior
@@ -33,6 +33,7 @@ Furthermore, customer sentiment is driven primarily by engagement depth rather t
 
 • Key Finding: Customer volume and total revenue are closely split between channels, with App-dominant customers accounting for 53.2% of classified users (213 vs. 187) and generating slightly higher total spend ($994.63K vs. $948.08K). However, Website users demonstrate a higher average spend per transaction/period ($111.87 vs. $104.66), while customer satisfaction remains virtually identical across both platforms (3.0 vs. 2.9).
 
+[View dashboard 3](
 
 ### 4. Quality & Perception
 
