@@ -16,7 +16,7 @@ Furthermore, customer sentiment is driven primarily by engagement depth rather t
 
 • Key Finding: While younger demographics drive the highest average spend—led by the 25–34 ($5.40K) and 18–24 ($5.08K) age groups—they report the lowest customer satisfaction (2.8 and 2.9, respectively, against a 3.0 average). Additionally, spending remains relatively consistent across most income brackets, showing that higher income does not linearly translate to higher spend (e.g., customers earning Under 25K spend $4.96K on average, outspending the 100–150K bracket at $4.33K).
 
-
+![customer_intelligence.png]
 
 ### 2. Engagement & Satisfaction
 
