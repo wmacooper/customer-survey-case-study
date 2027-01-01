@@ -33,7 +33,8 @@ Furthermore, customer sentiment is driven primarily by engagement depth rather t
 
 • Key Finding: Customer volume and total revenue are closely split between channels, with App-dominant customers accounting for 53.2% of classified users (213 vs. 187) and generating slightly higher total spend ($994.63K vs. $948.08K). However, Website users demonstrate a higher average spend per transaction/period ($111.87 vs. $104.66), while customer satisfaction remains virtually identical across both platforms (3.0 vs. 2.9).
 
-[View dashboard 3](
+[View dashboard 3](images/platform_behavior.png)
+<br>
 
 ### 4. Quality & Perception
 
@@ -41,7 +42,8 @@ Furthermore, customer sentiment is driven primarily by engagement depth rather t
 
 • Key Finding: Quality perception diverges sharply across platforms and segments even where overall satisfaction appears flat—Website users rate quality noticeably higher than App users (116 vs. 101), while younger customers report the lowest quality perception (84 for ages 18–24 vs. 126 for ages 65+). Furthermore, the highest-spending income bracket (150–200K) records the lowest quality perception index at 61, highlighting a critical disconnect between revenue contribution and perceived brand quality.
 
-
+[View dashboard 4](images/quality_perception.png)
+<br>
 
 ## Recommended Next Steps
 
