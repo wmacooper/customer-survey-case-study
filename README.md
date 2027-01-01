@@ -55,11 +55,26 @@ Furthermore, customer satisfaction is more strongly associated with engagement l
 
 ## Technical Implementation & Tools
 
-• Tools Used: Power BI Desktop, Power Query (ETL), DAX
-• Data Modeling: [e.g., Star schema connecting customer demographics, transaction history, and survey/engagement tables]
-• Key DAX Measures & Techniques:
-	• [e.g., Dynamic average reference lines using AVERAGEX / ALLSELECTED]
-	• [e.g., Custom engagement score bucketing and platform dominance segmentation]
-	• [e.g., Conditional formatting and consistent KPI card design across 4 analytical views]
+**Tools Used**
+- Power BI Desktop
+- Power Query
+- DAX (Data Analysis Expressions)
+
+**Data Preparation & Analysis**
+- Worked with a synthetic dataset containing 401 customer records.
+- Analyzed customer demographics, spending, engagement, satisfaction, and quality perception.
+- Compared customer behavior and survey responses across age groups, income brackets, geographic areas, and platform preferences.
+- Grouped customers into engagement tiers to examine differences in satisfaction and renewal likelihood.
+
+**Power BI & DAX**
+- Created DAX calculations for customer spending, satisfaction averages, and quality perception indices.
+- Developed measures to compare performance across customer segments.
+- Incorporated overall average reference lines to provide context for demographic comparisons.
+- Built four dashboard pages presenting customer spending, engagement, platform behavior, and quality perception.
+
+**Visualization & Reporting**
+- Used KPI cards, column charts, and comparative visualizations to communicate findings.
+- Organized dashboards around specific business questions.
+- Connected analytical findings to potential customer retention and engagement strategies.
 
   
