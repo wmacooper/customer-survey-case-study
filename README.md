@@ -25,7 +25,6 @@ Furthermore, customer satisfaction is more strongly associated with engagement l
 • Key Finding: Customer satisfaction scales sharply with engagement—rising from 1.5 in the lowest active tier (21–40) to 4.6 in the highest tier (81–100)—yet 89.3% of the customer base (358 of 401 customers) sits in the mid-range engagement tiers (41–80) where satisfaction averages only 2.6 to 3.3. Meanwhile, satisfaction remains nearly identical across platforms (3.0 on Website vs. 2.9 on App), indicating that engagement depth—not channel choice—is the primary driver of customer sentiment.
 
 [View dashboard 2](images/engagement_satisfaction.png)
-<br>
 
 ### 3. Platform Behavior
 
@@ -34,7 +33,6 @@ Furthermore, customer satisfaction is more strongly associated with engagement l
 • Key Finding: Customer volume and total revenue are closely split between channels, with App-dominant customers accounting for 53.2% of classified users (213 vs. 187) and generating slightly higher total spend ($994.63K vs. $948.08K). However, Website users demonstrate a higher average spend per transaction/period ($111.87 vs. $104.66), while customer satisfaction remains virtually identical across both platforms (3.0 vs. 2.9).
 
 [View dashboard 3](images/platform_behavior.png)
-<br>
 
 ### 4. Quality & Perception
 
@@ -43,13 +41,15 @@ Furthermore, customer satisfaction is more strongly associated with engagement l
 • Key Finding: Quality perception diverges sharply across platforms and segments even where overall satisfaction appears flat—Website users rate quality noticeably higher than App users (116 vs. 101), while younger customers report the lowest quality perception (84 for ages 18–24 vs. 126 for ages 65+). Furthermore, the highest-spending income bracket (150–200K) records the lowest quality perception index at 61, highlighting a critical disconnect between revenue contribution and perceived brand quality.
 
 [View dashboard 4](images/quality_perception.png)
-<br>
 
 ## Recommended Next Steps
 
 • Prioritize Retention for High-Spend, Low-Sentiment Cohorts: Launch targeted feedback and loyalty initiatives for customers aged 18–34 ($5.08K–$5.40K avg. spend) and the $150K–$200K income bracket ($5.44K avg. spend) to protect top-tier revenue from churn.
+
 • Move Mid-Tier Users Up the Engagement Curve: Focus lifecycle marketing and onboarding nudges on the 89.3% of customers (358 of 401) currently sitting in the 41–80 engagement score range to lift overall satisfaction and the 3.2 renewal likelihood baseline.
+
 • Audit the Mobile App User Experience: Investigate UX friction, feature parity, and performance on the mobile app, where users report a lower quality perception index (101 vs. 116) and lower average spend ($104.66 vs. $111.87) compared to Website users.
+
 • Investigate Geographic Outliers in Satisfaction: Conduct a localized operational review of City_CBD (2.45) and City_West (2.73) to identify service, fulfillment, or pricing bottlenecks pulling down overall satisfaction below the 3.0 benchmark.
 
 
