@@ -12,25 +12,26 @@ Dashboard Walkthrough & Key Findings
 
 • Business Question: Who are our customers, and how do spending patterns differ?
 • Key Finding: While younger demographics drive the highest average spend—led by the 25–34 ($5.40K) and 18–24 ($5.08K) age groups—they report the lowest customer satisfaction (2.8 and 2.9, respectively, against a 3.0 average). Additionally, spending remains relatively consistent across most income brackets, showing that higher income does not linearly translate to higher spend (e.g., customers earning Under 25K spend $4.96K on average, outspending the 100–150K bracket at $4.33K).
-• [Insert Screenshot: Tab 1 - Spending & Satisfaction]
+<img width="1312" height="725" alt="PowerBI_1" src="https://github.com/user-attachments/assets/65975097-bec1-48bf-8d02-3543d006e2ec" />
+
 
 2. Engagement & Satisfaction
 
 • Business Question: How does customer engagement impact satisfaction and renewal likelihood?
 • Key Finding: Customer satisfaction scales sharply with engagement—rising from 1.5 in the lowest active tier (21–40) to 4.6 in the highest tier (81–100)—yet 89.3% of the customer base (358 of 401 customers) sits in the mid-range engagement tiers (41–80) where satisfaction averages only 2.6 to 3.3. Meanwhile, satisfaction remains nearly identical across platforms (3.0 on Website vs. 2.9 on App), indicating that engagement depth—not channel choice—is the primary driver of customer sentiment.
-• [Insert Screenshot: Tab 2 - Engagement & Satisfaction]
+<img width="1327" height="731" alt="PowerBI_2" src="https://github.com/user-attachments/assets/84144bc2-8876-405c-895d-bfbb2a504461" />
 
 3. Platform Behavior
 
 • Business Question: How do customer volume, spend, and satisfaction compare across Website and App channels?
 • Key Finding: Customer volume and total revenue are closely split between channels, with App-dominant customers accounting for 53.2% of classified users (213 vs. 187) and generating slightly higher total spend ($994.63K vs. $948.08K). However, Website users demonstrate a higher average spend per transaction/period ($111.87 vs. $104.66), while customer satisfaction remains virtually identical across both platforms (3.0 vs. 2.9).
-• [Insert Screenshot: Tab 3 - Platform Behavior]
+<img width="1322" height="737" alt="PowerBI_3" src="https://github.com/user-attachments/assets/8c473a84-6e5d-4cff-83c4-440152a346a9" />
 
 4. Quality & Perception
 
 • Business Question: Where do brand quality perceptions diverge across platforms and customer segments?
 • Key Finding: Quality perception diverges sharply across platforms and segments even where overall satisfaction appears flat—Website users rate quality noticeably higher than App users (116 vs. 101), while younger customers report the lowest quality perception (84 for ages 18–24 vs. 126 for ages 65+). Furthermore, the highest-spending income bracket (150–200K) records the lowest quality perception index at 61, highlighting a critical disconnect between revenue contribution and perceived brand quality.
-• [Insert Screenshot: Tab 4 - Quality & Perception]
+<img width="1322" height="737" alt="PowerBI_4" src="https://github.com/user-attachments/assets/117eddf3-4e02-4f46-b37a-7a7e3d64e5b0" />
 
 
 Recommended Next Steps
