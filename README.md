@@ -6,7 +6,7 @@ Note: To protect employer confidentiality, this portfolio case study uses synthe
 ## Executive Overview
 
 An analysis of 401 customers generating $1.94M in total spend ($4.84K average per customer) reveals a critical disconnect between revenue contribution and customer sentiment. While younger cohorts (ages 18–34) and upper-middle earners ($150K–$200K) drive the highest average spend, they report the lowest customer satisfaction (2.8–2.9 out of 5.0) and quality perception scores (61–84).
-Furthermore, customer sentiment is driven primarily by engagement depth rather than channel choice: satisfaction scales sharply from 1.5 to 4.6 across engagement tiers, yet 89.3% of customers remain concentrated in mid-range engagement levels (41–80). Although revenue and satisfaction are evenly split between Website ($948.08K; 3.0) and App ($994.63K; 2.9), Website users perceive significantly higher product quality (116 vs. 101), highlighting an opportunity to elevate the mobile app experience and deepen engagement among high-value segments.
+Furthermore, customer satisfaction is more strongly associated with engagement levels than platform preference. Satisfaction scales sharply from 1.5 to 4.6 across engagement tiers, yet 89.3% of customers remain concentrated in mid-range engagement levels (41–80). Although revenue and satisfaction are evenly split between Website ($948.08K; 3.0) and App ($994.63K; 2.9), Website users perceive significantly higher product quality (116 vs. 101), highlighting an opportunity to elevate the mobile app experience and deepen engagement among high-value segments.
 
 ## Dashboard Walkthrough & Key Findings
 
