@@ -1,7 +1,7 @@
 # customer-survey-case-study
 Note: To protect employer confidentiality, this portfolio case study uses synthetic, illustrative customer data modeled on real-world subscriber retention and survey research frameworks.
 
-## Customer Intelligence & Retention Analysis (Power BI)
+## Subscriber Survey Case Study (Power BI)
 
 ## Executive Overview
 
